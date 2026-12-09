@@ -1,0 +1,91 @@
+﻿id,nama,kelas,semester,sks,dosen_id,jumlah_mhs,kelompok_mhs
+MK01,Metodologi Penelitian,A,V,3,D01,45,V-A
+MK02,Metodologi Penelitian,B,V,3,D02,45,V-B
+MK03,Analisis dan Desain Perangkat Lunak,A,V,3,D03,45,V-A
+MK04,Analisis dan Desain Perangkat Lunak,B,V,3,D04,41,V-B
+MK05,Pengolahan Citra Digital,A,V,3,D04,48,V-A
+MK06,Pengolahan Citra Digital,B,V,3,D05,45,V-B
+MK07,Jaringan Syaraf Tiruan,A,V,3,D06,44,V-A
+MK08,Jaringan Syaraf Tiruan,B,V,3,D05,43,V-B
+MK09,Data Mining,A,V,3,D05,46,V-A
+MK10,Data Mining,B,V,3,D07,45,V-B
+MK11,Penjaminan Mutu Perangkat Lunak,A,V,3,D04,79,V
+MK12,Requirement Engineering,A,V,3,D03,116,V;VII
+MK13,Algoritma Genetik,A,V,3,D08,74,V
+MK14,Administrasi Basis Data,A,VII,3,D02,35,VII
+MK15,Deep Learning,A,VII,3,D08,38,VII
+MK16,Sistem Digital,A,I,3,D05,49,I-A
+MK17,Sistem Digital,B,I,3,D06,50,I-B
+MK18,Basis Data I,A,III,3,D02,48,III-A
+MK19,Basis Data I,B,III,3,D07,47,III-B
+MK20,Pengantar Teknik Informatika,A,I,3,D01,49,I-A
+MK21,Agama Islam,A,III,2,D09,32,III
+MK22,Agama Katolik,A,III,2,D10,6,III
+MK23,Agama Kristen Protestan,A,III,2,D11,50,III
+MK24,Algoritma dan Pemrograman I,A,I,3,D23,49,I-A
+MK25,Algoritma dan Pemrograman I,B,I,3,D12,49,I-B
+MK26,Aljabar Linier dan Matriks,A,I,3,D01,48,I-A
+MK27,Aljabar Linier dan Matriks,B,I,3,D14,51,I-B
+MK28,Arsitektur dan Organisasi Komputer,A,I,3,D15,48,I-A
+MK29,Arsitektur dan Organisasi Komputer,B,I,3,D26,49,I-B
+MK30,Bahasa Inggris,A,III,2,D17,91,III
+MK31,Interaksi Manusia dan Komputer,A,III,3,D02,47,III-A
+MK32,Interaksi Manusia dan Komputer,B,III,3,D25,47,III-B
+MK33,Jaringan Komputer,A,III,3,D19,47,III-A
+MK34,Jaringan Komputer,B,III,3,D06,47,III-B
+MK35,Kalkulus I,A,I,2,D12,101,I
+MK36,Keamanan Data dan Informasi,A,VII,3,D19,9,VII-A
+MK37,Keamanan Data dan Informasi,B,V,3,D06,7,V-B
+MK38,Kecerdasan Buatan,A,III,3,D20,47,III-A
+MK39,Kecerdasan Buatan,B,III,3,D26,47,III-B
+MK40,Kompleksitas Algoritma,A,III,3,D19,49,III-A
+MK41,Kompleksitas Algoritma,B,III,3,D20,48,III-B
+MK42,Logika Diskrit,A,I,3,D23,52,I-A
+MK43,Logika Diskrit,B,I,3,D07,51,I-B
+MK44,Pancasila,A,III,2,D21,62,III
+MK45,Pemrograman Berorientasi Objek,A,III,3,D22,47,III-A
+MK46,Pemrograman Berorientasi Objek,B,III,3,D07,47,III-B
+MK47,Pengantar Teknik Informatika,B,I,3,D15,50,I-B
+MK48,Visualisasi Data,A,VII,3,D20,33,VII-A
+MK49,Rekayasa Perangkat Lunak,A,II,3,D23,50,II-A
+MK50,Rekayasa Perangkat Lunak,B,II,3,D02,49,II-B
+MK51,Metode Numerik,A,II,3,D01,50,II-A
+MK52,Metode Numerik,B,II,3,D24,49,II-B
+MK53,Teori Bahasa dan Otomata,A,II,3,D08,48,II-A
+MK54,Teori Bahasa dan Otomata,B,II,3,D03,49,II-B
+MK55,Algoritma dan Pemrograman II,A,II,3,D07,49,II-A
+MK56,Algoritma dan Pemrograman II,B,II,3,D19,48,II-B
+MK57,Struktur Data,A,II,3,D23,48,II-A
+MK58,Struktur Data,B,II,3,D22,49,II-B
+MK59,Kalkulus II,A,II,2,D12,50,II-A
+MK60,Kalkulus II,B,II,2,D24,50,II-B
+MK61,Sistem Operasi,A,II,3,D15,49,II-A
+MK62,Sistem Operasi,B,II,3,D25,48,II-B
+MK63,Kewarganegaraan (TI),A,II,2,D21,88,II
+MK64,Basis Data II,A,IV,3,D02,46,IV-A
+MK65,Basis Data II,B,IV,3,D08,41,IV-B
+MK66,Statistika I,A,IV,3,D23,44,IV-A
+MK67,Statistika I,B,IV,3,D01,42,IV-B
+MK68,Manajemen Proyek,A,IV,3,D04,46,IV-A
+MK69,Manajemen Proyek,B,IV,3,D01,41,IV-B
+MK70,Komputasi Paralel dan Terdistribusi,A,IV,3,D26,44,IV-A
+MK71,Komputasi Paralel dan Terdistribusi,B,IV,3,D06,43,IV-B
+MK72,Grafika Komputer,A,IV,3,D04,46,IV-A
+MK73,Grafika Komputer,B,IV,3,D19,41,IV-B
+MK74,Etika Profesi,A,IV,2,D01,36,IV-A
+MK75,Etika Profesi,B,IV,2,D15,37,IV-B
+MK76,Pemrograman Web dan Mobile,A,IV,3,D07,46,IV-A
+MK77,Pemrograman Web dan Mobile,B,IV,3,D19,41,IV-B
+MK78,Machine Learning,A,VI,3,D08,43,VI-A
+MK79,Machine Learning,B,VI,3,D13,44,VI-B
+MK80,Internet of Things,A,VI,3,D06,47,VI-A
+MK81,Internet of Things,B,VI,3,D07,47,VI-B
+MK82,Computer Vision,A,VI,3,D19,51,VI
+MK83,Secure Software Engineering,A,VI,3,D06,46,VI
+MK84,Bahasa Indonesia,A,VI,2,D27,34,VI
+MK85,Perancangan User Experience,A,VI,3,D03,77,VI
+MK86,Cloud Computing,A,VI,3,D19,84,VI
+MK87,Penalaran Komputer,A,VIII,3,D08,38,VIII
+MK88,Program Profesional,A,VII,3,D03,5,VII
+MK89,Technopreneurship,A,VI,3,D01,1,VI
+MK90,Agama Hindu/Kaharingan,A,III,2,D28,1,III

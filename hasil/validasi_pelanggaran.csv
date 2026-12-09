@@ -1,0 +1,11 @@
+﻿jenis,kendala,jumlah,status
+KERAS,dosen,0,AMAN
+KERAS,ruang,0,AMAN
+KERAS,kelompok,0,AMAN
+KERAS,dpna_wajib,0,AMAN
+KERAS,kapasitas,0,AMAN
+KERAS,slot_terblokir,0,AMAN
+KERAS,ab_beda_slot,0,AMAN
+LUNAK,jeda,0,OPTIMAL
+LUNAK,preferensi_dosen,0,OPTIMAL
+LUNAK,dpna_minor,1,PENALTI

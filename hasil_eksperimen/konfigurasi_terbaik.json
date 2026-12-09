@@ -1,0 +1,31 @@
+{
+  "pop": 200,
+  "gen": 300,
+  "pc": 0.8,
+  "pm": 0.05,
+  "elit": 2,
+  "seleksi": "turnamen",
+  "k_turnamen": 3,
+  "crossover": "uniform",
+  "adaptif": true,
+  "pm_maks": 0.25,
+  "jendela_stagnasi": 10,
+  "repair_prob": 0.1,
+  "repair_kelas": 3,
+  "repair_coba": 12,
+  "repair_elit": true,
+  "lokal": true,
+  "lokal_unit": 8,
+  "lokal_coba": 16,
+  "lokal_prob": 0.0,
+  "imigran": 0.05,
+  "domain": true,
+  "bobot": {
+    "w_hard": 100.0,
+    "w_gap": 1.0,
+    "w_pref": 1.0,
+    "w_minor": 1.0
+  },
+  "berhenti_jika_valid": false,
+  "stagnasi_berhenti": 0
+}

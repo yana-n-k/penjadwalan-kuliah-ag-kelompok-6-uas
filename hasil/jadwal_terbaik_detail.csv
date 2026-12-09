@@ -1,0 +1,91 @@
+﻿id_mk,mata_kuliah,kelas,dosen,kelompok_mhs,jumlah_mhs,hari,slot_ke,jam,ruang,kapasitas_ruang
+MK35,Kalkulus I,A,"Abertun Sagit Sahay, S.T., M.Eng.",I,101,Senin,1,7:00-9:30,AUDITORIUM-FT,120
+MK09,Data Mining,A,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",V-A,46,Senin,1,7:00-9:30,FT3,65
+MK70,Komputasi Paralel dan Terdistribusi,A,"Rony Teguh, S.Kom., M.T., Ph.D.",IV-A,44,Senin,1,7:00-9:30,FT4,60
+MK87,Penalaran Komputer,A,"Novera Kristianti, S.T., M.T.",VIII,38,Senin,1,7:00-9:30,FT6,100
+MK10,Data Mining,B,"Efrans Christian, S.T., M.T.",V-B,45,Senin,1,7:00-9:30,FT7,105
+MK82,Computer Vision,A,"Agus Sehatman Saragih, S.T., M.Eng.",VI,51,Senin,1,7:00-9:30,FT8,80
+MK71,Komputasi Paralel dan Terdistribusi,B,"Septian Geges, S.Kom., M.Kom.",IV-B,43,Senin,1,7:00-9:30,GKTA-LT5,60
+MK28,Arsitektur dan Organisasi Komputer,A,"Drs. Jadiaman Parhusip, M.Kom.",I-A,48,Senin,2,9:30-12:00,AUDITORIUM-FT,120
+MK44,Pancasila,A,"Ir. Dody Ariyantho Kusma Wijaya, S.Hut., M.Si.",III,62,Senin,2,9:30-12:00,FT3,65
+MK07,Jaringan Syaraf Tiruan,A,"Septian Geges, S.Kom., M.Kom.",V-A,44,Senin,2,9:30-12:00,FT4,60
+MK29,Arsitektur dan Organisasi Komputer,B,"Rony Teguh, S.Kom., M.T., Ph.D.",I-B,49,Senin,2,9:30-12:00,FT5,80
+MK84,Bahasa Indonesia,A,"Dr. Misnawati, S.Pd., M.Pd.",VI,34,Senin,2,9:30-12:00,FT7,105
+MK52,Metode Numerik,B,"Liyando Hermawan Hasibuan, S.T., M.Kom.",II-B,49,Senin,2,9:30-12:00,FT8,80
+MK51,Metode Numerik,A,"Felicia Sylviana, S.T., M.M.",II-A,50,Senin,2,9:30-12:00,GKTA-LT4,60
+MK08,Jaringan Syaraf Tiruan,B,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",V-B,43,Senin,2,9:30-12:00,GKTA-LT5,60
+MK85,Perancangan User Experience,A,"Ressa Priskila, S.T., M.T.",VI,77,Senin,3,12:00-14:30,AUDITORIUM-FT,120
+MK26,Aljabar Linier dan Matriks,A,"Felicia Sylviana, S.T., M.M.",I-A,48,Senin,3,12:00-14:30,FT4,60
+MK15,Deep Learning,A,"Novera Kristianti, S.T., M.T.",VII,38,Senin,3,12:00-14:30,FT6,100
+MK21,Agama Islam,A,"Dr. Syamhudian Noor, S.H.I., M.Ag.",III,32,Senin,3,12:00-14:30,FT8,80
+MK27,Aljabar Linier dan Matriks,B,"Enny Dwi Oktaviyani, S.T., M.Kom.",I-B,51,Senin,3,12:00-14:30,GKTA-LT5,60
+MK63,Kewarganegaraan (TI),A,"Ir. Dody Ariyantho Kusma Wijaya, S.Hut., M.Si.",II,88,Senin,4,12:50-15:20,FT7,105
+MK37,Keamanan Data dan Informasi,B,"Septian Geges, S.Kom., M.Kom.",V-B,7,Senin,4,12:50-15:20,GKTA-LT4,60
+MK69,Manajemen Proyek,B,"Felicia Sylviana, S.T., M.M.",IV-B,41,Selasa,1,7:00-9:30,AUDITORIUM-FT,120
+MK42,Logika Diskrit,A,"Widiatry, S.T., M.T.",I-A,52,Selasa,1,7:00-9:30,FT3,65
+MK68,Manajemen Proyek,A,"Deddy Ronaldo, S.T., M.T.",IV-A,46,Selasa,1,7:00-9:30,FT9,80
+MK43,Logika Diskrit,B,"Efrans Christian, S.T., M.T.",I-B,51,Selasa,1,7:00-9:30,GKTA-LT4,60
+MK90,Agama Hindu/Kaharingan,A,"Dr. Dhanu Pitoyo, S.Ag., M.Si.",III,1,Selasa,1,7:00-9:30,GKTA-LT5,60
+MK33,Jaringan Komputer,A,"Agus Sehatman Saragih, S.T., M.Eng.",III-A,47,Selasa,2,9:30-12:00,AUDITORIUM-FT,120
+MK54,Teori Bahasa dan Otomata,B,"Ressa Priskila, S.T., M.T.",II-B,49,Selasa,2,9:30-12:00,FT6,100
+MK67,Statistika I,B,"Felicia Sylviana, S.T., M.M.",IV-B,42,Selasa,2,9:30-12:00,FT7,105
+MK53,Teori Bahasa dan Otomata,A,"Novera Kristianti, S.T., M.T.",II-A,48,Selasa,2,9:30-12:00,FT8,80
+MK66,Statistika I,A,"Widiatry, S.T., M.T.",IV-A,44,Selasa,2,9:30-12:00,FT9,80
+MK34,Jaringan Komputer,B,"Septian Geges, S.Kom., M.Kom.",III-B,47,Selasa,2,9:30-12:00,GKTA-LT4,60
+MK56,Algoritma dan Pemrograman II,B,"Agus Sehatman Saragih, S.T., M.Eng.",II-B,48,Selasa,3,12:00-14:30,FT3,65
+MK55,Algoritma dan Pemrograman II,A,"Efrans Christian, S.T., M.T.",II-A,49,Selasa,3,12:00-14:30,FT4,60
+MK05,Pengolahan Citra Digital,A,"Deddy Ronaldo, S.T., M.T.",V-A,48,Selasa,3,12:00-14:30,FT5,80
+MK14,Administrasi Basis Data,A,"Devi Karolita, S.Kom., M.Kom., Ph.D.",VII,35,Selasa,3,12:00-14:30,FT8,80
+MK06,Pengolahan Citra Digital,B,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",V-B,45,Selasa,3,12:00-14:30,FT9,80
+MK23,Agama Kristen Protestan,A,"Suryadi, S.Th., M.Pd.",III,50,Selasa,4,12:50-15:20,GKTA-LT5,60
+MK39,Kecerdasan Buatan,B,"Rony Teguh, S.Kom., M.T., Ph.D.",III-B,47,Rabu,1,7:00-9:30,AUDITORIUM-FT,120
+MK65,Basis Data II,B,"Novera Kristianti, S.T., M.T.",IV-B,41,Rabu,1,7:00-9:30,FT6,100
+MK64,Basis Data II,A,"Devi Karolita, S.Kom., M.Kom., Ph.D.",IV-A,46,Rabu,1,7:00-9:30,FT7,105
+MK38,Kecerdasan Buatan,A,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",III-A,47,Rabu,1,7:00-9:30,FT8,80
+MK36,Keamanan Data dan Informasi,A,"Agus Sehatman Saragih, S.T., M.Eng.",VII-A,9,Rabu,1,7:00-9:30,GKTA-LT5,60
+MK12,Requirement Engineering,A,"Ressa Priskila, S.T., M.T.",V;VII,116,Rabu,2,9:30-12:00,AUDITORIUM-FT,120
+MK47,Pengantar Teknik Informatika,B,"Drs. Jadiaman Parhusip, M.Kom.",I-B,50,Rabu,2,9:30-12:00,FT3,65
+MK72,Grafika Komputer,A,"Deddy Ronaldo, S.T., M.T.",IV-A,46,Rabu,2,9:30-12:00,FT4,60
+MK32,Interaksi Manusia dan Komputer,B,"Licantik, S.Kom., M.Kom.",III-B,47,Rabu,2,9:30-12:00,FT5,80
+MK73,Grafika Komputer,B,"Agus Sehatman Saragih, S.T., M.Eng.",IV-B,41,Rabu,2,9:30-12:00,FT6,100
+MK31,Interaksi Manusia dan Komputer,A,"Devi Karolita, S.Kom., M.Kom., Ph.D.",III-A,47,Rabu,2,9:30-12:00,FT7,105
+MK80,Internet of Things,A,"Septian Geges, S.Kom., M.Kom.",VI-A,47,Rabu,2,9:30-12:00,FT8,80
+MK81,Internet of Things,B,"Efrans Christian, S.T., M.T.",VI-B,47,Rabu,2,9:30-12:00,GKTA-LT4,60
+MK20,Pengantar Teknik Informatika,A,"Felicia Sylviana, S.T., M.M.",I-A,49,Rabu,2,9:30-12:00,GKTA-LT5,60
+MK18,Basis Data I,A,"Devi Karolita, S.Kom., M.Kom., Ph.D.",III-A,48,Rabu,3,12:00-14:30,AUDITORIUM-FT,120
+MK19,Basis Data I,B,"Efrans Christian, S.T., M.T.",III-B,47,Rabu,3,12:00-14:30,FT3,65
+MK74,Etika Profesi,A,"Felicia Sylviana, S.T., M.M.",IV-A,36,Rabu,3,12:00-14:30,FT5,80
+MK59,Kalkulus II,A,"Abertun Sagit Sahay, S.T., M.Eng.",II-A,50,Rabu,3,12:00-14:30,FT6,100
+MK78,Machine Learning,A,"Novera Kristianti, S.T., M.T.",VI-A,43,Rabu,3,12:00-14:30,FT7,105
+MK60,Kalkulus II,B,"Liyando Hermawan Hasibuan, S.T., M.Kom.",II-B,50,Rabu,3,12:00-14:30,FT8,80
+MK79,Machine Learning,B,"Nova Noor Kamala Sari, S.T., M.Kom.",VI-B,44,Rabu,3,12:00-14:30,FT9,80
+MK75,Etika Profesi,B,"Drs. Jadiaman Parhusip, M.Kom.",IV-B,37,Rabu,3,12:00-14:30,GKTA-LT5,60
+MK01,Metodologi Penelitian,A,"Felicia Sylviana, S.T., M.M.",V-A,45,Kamis,1,7:00-9:30,AUDITORIUM-FT,120
+MK16,Sistem Digital,A,"Nahumi Nugrahaningsih, S.T., M.T., Ph.D.",I-A,49,Kamis,1,7:00-9:30,FT5,80
+MK17,Sistem Digital,B,"Septian Geges, S.Kom., M.Kom.",I-B,50,Kamis,1,7:00-9:30,FT6,100
+MK02,Metodologi Penelitian,B,"Devi Karolita, S.Kom., M.Kom., Ph.D.",V-B,45,Kamis,1,7:00-9:30,FT7,105
+MK40,Kompleksitas Algoritma,A,"Agus Sehatman Saragih, S.T., M.Eng.",III-A,49,Kamis,1,7:00-9:30,FT9,80
+MK41,Kompleksitas Algoritma,B,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",III-B,48,Kamis,1,7:00-9:30,GKTA-LT4,60
+MK88,Program Profesional,A,"Ressa Priskila, S.T., M.T.",VII,5,Kamis,1,7:00-9:30,GKTA-LT5,60
+MK83,Secure Software Engineering,A,"Septian Geges, S.Kom., M.Kom.",VI,46,Kamis,2,9:30-12:00,AUDITORIUM-FT,120
+MK77,Pemrograman Web dan Mobile,B,"Agus Sehatman Saragih, S.T., M.Eng.",IV-B,41,Kamis,2,9:30-12:00,FT3,65
+MK76,Pemrograman Web dan Mobile,A,"Efrans Christian, S.T., M.T.",IV-A,46,Kamis,2,9:30-12:00,FT4,60
+MK49,Rekayasa Perangkat Lunak,A,"Widiatry, S.T., M.T.",II-A,50,Kamis,2,9:30-12:00,FT5,80
+MK30,Bahasa Inggris,A,"Muhammad Rezeki, S.Pd.I., M.Pd.",III,91,Kamis,2,9:30-12:00,FT6,100
+MK11,Penjaminan Mutu Perangkat Lunak,A,"Deddy Ronaldo, S.T., M.T.",V,79,Kamis,2,9:30-12:00,FT8,80
+MK50,Rekayasa Perangkat Lunak,B,"Devi Karolita, S.Kom., M.Kom., Ph.D.",II-B,49,Kamis,2,9:30-12:00,GKTA-LT4,60
+MK22,Agama Katolik,A,"Tadius Marjuni Sugeng, S.Ag., M.Ag.",III,6,Kamis,3,12:00-14:30,FT8,80
+MK62,Sistem Operasi,B,"Licantik, S.Kom., M.Kom.",II-B,48,Kamis,4,12:50-15:20,FT4,60
+MK61,Sistem Operasi,A,"Drs. Jadiaman Parhusip, M.Kom.",II-A,49,Kamis,4,12:50-15:20,FT5,80
+MK04,Analisis dan Desain Perangkat Lunak,B,"Deddy Ronaldo, S.T., M.T.",V-B,41,Kamis,4,12:50-15:20,FT7,105
+MK03,Analisis dan Desain Perangkat Lunak,A,"Ressa Priskila, S.T., M.T.",V-A,45,Kamis,4,12:50-15:20,FT9,80
+MK89,Technopreneurship,A,"Felicia Sylviana, S.T., M.M.",VI,1,Kamis,4,12:50-15:20,GKTA-LT4,60
+MK48,Visualisasi Data,A,"Ariesta Lestari, S.Kom., M.Cs., Ph.D.",VII-A,33,Jumat,1,7:00-9:30,FT4,60
+MK57,Struktur Data,A,"Widiatry, S.T., M.T.",II-A,48,Jumat,1,7:00-9:30,FT5,80
+MK13,Algoritma Genetik,A,"Novera Kristianti, S.T., M.T.",V,74,Jumat,1,7:00-9:30,FT6,100
+MK86,Cloud Computing,A,"Agus Sehatman Saragih, S.T., M.Eng.",VI,84,Jumat,1,7:00-9:30,FT7,105
+MK58,Struktur Data,B,"Tomas Leonardo, S.T., M.T.I.",II-B,49,Jumat,1,7:00-9:30,FT9,80
+MK25,Algoritma dan Pemrograman I,B,"Abertun Sagit Sahay, S.T., M.Eng.",I-B,49,Jumat,4,12:50-15:20,AUDITORIUM-FT,120
+MK45,Pemrograman Berorientasi Objek,A,"Tomas Leonardo, S.T., M.T.I.",III-A,47,Jumat,4,12:50-15:20,FT4,60
+MK46,Pemrograman Berorientasi Objek,B,"Efrans Christian, S.T., M.T.",III-B,47,Jumat,4,12:50-15:20,FT5,80
+MK24,Algoritma dan Pemrograman I,A,"Widiatry, S.T., M.T.",I-A,49,Jumat,4,12:50-15:20,FT8,80

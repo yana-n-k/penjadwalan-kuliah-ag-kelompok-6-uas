@@ -1,0 +1,242 @@
+﻿Slot,Senin,Selasa,Rabu,Kamis,Jumat
+Slot 1 (7:00-9:30),"MK09 Data Mining (A)
+FT3
+
+MK10 Data Mining (B)
+FT7
+
+MK35 Kalkulus I (A)
+AUDITORIUM-FT
+
+MK70 Komputasi Paralel dan Terdistribusi (A)
+FT4
+
+MK71 Komputasi Paralel dan Terdistribusi (B)
+GKTA-LT5
+
+MK82 Computer Vision (A)
+FT8
+
+MK87 Penalaran Komputer (A)
+FT6","MK42 Logika Diskrit (A)
+FT3
+
+MK43 Logika Diskrit (B)
+GKTA-LT4
+
+MK68 Manajemen Proyek (A)
+FT9
+
+MK69 Manajemen Proyek (B)
+AUDITORIUM-FT
+
+MK90 Agama Hindu/Kaharingan (A)
+GKTA-LT5","MK36 Keamanan Data dan Informasi (A)
+GKTA-LT5
+
+MK38 Kecerdasan Buatan (A)
+FT8
+
+MK39 Kecerdasan Buatan (B)
+AUDITORIUM-FT
+
+MK64 Basis Data II (A)
+FT7
+
+MK65 Basis Data II (B)
+FT6","MK01 Metodologi Penelitian (A)
+AUDITORIUM-FT
+
+MK02 Metodologi Penelitian (B)
+FT7
+
+MK16 Sistem Digital (A)
+FT5
+
+MK17 Sistem Digital (B)
+FT6
+
+MK40 Kompleksitas Algoritma (A)
+FT9
+
+MK41 Kompleksitas Algoritma (B)
+GKTA-LT4
+
+MK88 Program Profesional (A)
+GKTA-LT5","MK13 Algoritma Genetik (A)
+FT6
+
+MK48 Visualisasi Data (A)
+FT4
+
+MK57 Struktur Data (A)
+FT5
+
+MK58 Struktur Data (B)
+FT9
+
+MK86 Cloud Computing (A)
+FT7"
+Slot 2 (9:30-12:00),"MK07 Jaringan Syaraf Tiruan (A)
+FT4
+
+MK08 Jaringan Syaraf Tiruan (B)
+GKTA-LT5
+
+MK28 Arsitektur dan Organisasi Komputer (A)
+AUDITORIUM-FT
+
+MK29 Arsitektur dan Organisasi Komputer (B)
+FT5
+
+MK44 Pancasila (A)
+FT3
+
+MK51 Metode Numerik (A)
+GKTA-LT4
+
+MK52 Metode Numerik (B)
+FT8
+
+MK84 Bahasa Indonesia (A)
+FT7","MK33 Jaringan Komputer (A)
+AUDITORIUM-FT
+
+MK34 Jaringan Komputer (B)
+GKTA-LT4
+
+MK53 Teori Bahasa dan Otomata (A)
+FT8
+
+MK54 Teori Bahasa dan Otomata (B)
+FT6
+
+MK66 Statistika I (A)
+FT9
+
+MK67 Statistika I (B)
+FT7","MK12 Requirement Engineering (A)
+AUDITORIUM-FT
+
+MK20 Pengantar Teknik Informatika (A)
+GKTA-LT5
+
+MK31 Interaksi Manusia dan Komputer (A)
+FT7
+
+MK32 Interaksi Manusia dan Komputer (B)
+FT5
+
+MK47 Pengantar Teknik Informatika (B)
+FT3
+
+MK72 Grafika Komputer (A)
+FT4
+
+MK73 Grafika Komputer (B)
+FT6
+
+MK80 Internet of Things (A)
+FT8
+
+MK81 Internet of Things (B)
+GKTA-LT4","MK11 Penjaminan Mutu Perangkat Lunak (A)
+FT8
+
+MK30 Bahasa Inggris (A)
+FT6
+
+MK49 Rekayasa Perangkat Lunak (A)
+FT5
+
+MK50 Rekayasa Perangkat Lunak (B)
+GKTA-LT4
+
+MK76 Pemrograman Web dan Mobile (A)
+FT4
+
+MK77 Pemrograman Web dan Mobile (B)
+FT3
+
+MK83 Secure Software Engineering (A)
+AUDITORIUM-FT",
+Slot 3 (12:00-14:30),"MK15 Deep Learning (A)
+FT6
+
+MK21 Agama Islam (A)
+FT8
+
+MK26 Aljabar Linier dan Matriks (A)
+FT4
+
+MK27 Aljabar Linier dan Matriks (B)
+GKTA-LT5
+
+MK85 Perancangan User Experience (A)
+AUDITORIUM-FT","MK05 Pengolahan Citra Digital (A)
+FT5
+
+MK06 Pengolahan Citra Digital (B)
+FT9
+
+MK14 Administrasi Basis Data (A)
+FT8
+
+MK55 Algoritma dan Pemrograman II (A)
+FT4
+
+MK56 Algoritma dan Pemrograman II (B)
+FT3","MK18 Basis Data I (A)
+AUDITORIUM-FT
+
+MK19 Basis Data I (B)
+FT3
+
+MK59 Kalkulus II (A)
+FT6
+
+MK60 Kalkulus II (B)
+FT8
+
+MK74 Etika Profesi (A)
+FT5
+
+MK75 Etika Profesi (B)
+GKTA-LT5
+
+MK78 Machine Learning (A)
+FT7
+
+MK79 Machine Learning (B)
+FT9","MK22 Agama Katolik (A)
+FT8",
+Slot 4 (12:50-15:20),"MK37 Keamanan Data dan Informasi (B)
+GKTA-LT4
+
+MK63 Kewarganegaraan (TI) (A)
+FT7","MK23 Agama Kristen Protestan (A)
+GKTA-LT5",,"MK03 Analisis dan Desain Perangkat Lunak (A)
+FT9
+
+MK04 Analisis dan Desain Perangkat Lunak (B)
+FT7
+
+MK61 Sistem Operasi (A)
+FT5
+
+MK62 Sistem Operasi (B)
+FT4
+
+MK89 Technopreneurship (A)
+GKTA-LT4","MK24 Algoritma dan Pemrograman I (A)
+FT8
+
+MK25 Algoritma dan Pemrograman I (B)
+AUDITORIUM-FT
+
+MK45 Pemrograman Berorientasi Objek (A)
+FT4
+
+MK46 Pemrograman Berorientasi Objek (B)
+FT5"
+Slot 5 (14:30-17:00),,,,,
