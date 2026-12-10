@@ -21,6 +21,8 @@ hasil_eksperimen/     hasil eksperimen lengkap (tuning, ablasi, 30 run perbandin
 
 ## Menjalankan
 ```bash
+git clone https://github.com/yana-n-k/penjadwalan-kuliah-ag-kelompok-6-uas.git
+cd penjadwalan-kuliah-ag-kelompok-6-uas
 pip install -r requirements.txt
 python run_ag.py --data data --runs 10 --gen 300 --pop 200   # keluaran di hasil/ (pop 200 = konfigurasi terbaik)
 streamlit run app.py                                       # aplikasi
@@ -44,7 +46,7 @@ Mode eksperimen lain: `--mode tuning | grid | ablasi | final`. Seed tetap (1000+
 - **Fitness** = 1 / (1 + biaya), biaya = 100 x (keras) + 1 x jeda + 1 x preferensi + 1 x konflik minor.
   Alasan bobot: satu pelanggaran keras (100) lebih mahal daripada seluruh penalti lunak yang masih
   tersisa pada jadwal baik (puluhan poin), sehingga AG tidak menukar kelayakan dengan kenyamanan.
-  Bobot dapat diubah (`--w-hard`, dst.) dan perlu dibahas/diuji sensitivitasnya di laporan.
+  Bobot dapat diubah (`--w-hard`, dst.).
 
 ## Operator & pengembangan UAS
 Dasar: inisialisasi acak, seleksi roulette dan turnamen, crossover satu titik/uniform, mutasi acak, elitisme.
@@ -59,7 +61,7 @@ Pengembangan (masing-masing dapat dimatikan untuk ablasi):
 
 Domain-aware: inisialisasi dan mutasi hanya memilih slot yang tidak terblokir dan ruang yang kapasitasnya cukup.
 
-## Data & asumsi yang harus dicek / disebut di laporan
+## Data & asumsi
 - 90 kelas dari DPNA ganjil 2026/2027 + jadwal genap 2025/2026 (MK ganda mengikuti kurikulum OBE).
 - **Kapasitas ruang adalah asumsi** (batas bawah dari peserta terbanyak yang pernah ditempatkan di ruang itu pada jadwal asli).
 - **Preferensi dosen adalah asumsi**: `preferensi_dosen.csv` berisi aturan umum "semua dosen menghindari slot 5 (14:30-17:00)".
@@ -128,7 +130,7 @@ Uji statistik (acuan: AG terbaik, n = 30 per metode):
 daripada Greedy (11,93). Namun pada data ini AG **kalah dari Hill Climbing (0,13) dan Simulated Annealing (1,27)** pada anggaran
 evaluasi yang sama, dan selisihnya signifikan. Penjelasan yang masuk akal: ruang pencarian masalah ini relatif mulus bagi
 pencarian lokal (tetangga = memindahkan satu kelas), sehingga metode berbasis satu solusi sangat efisien, sedangkan AG
-membagi anggarannya ke seluruh populasi. Hasil ini sebaiknya dilaporkan apa adanya.
+membagi anggarannya ke seluruh populasi.
 
 Berkas hasil lengkap: `tuning_*.csv`, `ablasi_*.csv`, `perbandingan_*.csv`, `uji_statistik.csv`, `boxplot_perbandingan.png`,
 `konvergensi_perbandingan.png`, `konfigurasi_terbaik.json`.
@@ -139,4 +141,7 @@ Folder `hasil/` berisi keluaran `python run_ag.py --runs 10 --pop 200` (jadwal E
 ## Pemetaan ke checklist UAS
 - [x] Fitness berbobot + penjelasan bobot  - [x] >= 2 perbaikan operator (ada 5)  - [x] eksperimen parameter (`tuning`/`grid`, hasil di `hasil_eksperimen/`)
 - [x] pembanding (AG-UTS, HC, SA, Greedy) + rata-rata, simpangan baku, waktu, uji t & Wilcoxon (Mann-Whitney)
-- [x] aplikasi Streamlit  - [ ] laporan 15-25 halaman, video demo, slide, peer assessment (dikerjakan tim)
+- [x] aplikasi Streamlit
+
+## Dokumen pengumpulan
+Laporan akhir, video demo, dan slide presentasi dikumpulkan melalui Google Drive kelompok: **https://drive.google.com/drive/u/0/folders/1qhhd9Xau54QWkmSF_BwPIQ26-poqWa1A**
